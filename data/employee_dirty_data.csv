@@ -1,0 +1,12 @@
+employee_id,name,department,age,salary,city,joining_date
+1,Alice Johnson,Engineering,29,75000,London,2021-03-15
+2,Bob Smith,Marketing,34,68000,Manchester,2020-07-01
+3,Charlie Brown,Engineering,,82000,Birmingham,2019-11-20
+4,David Wilson,HR,45,,Leeds,2018-05-30
+5,Eva Green,Finance,38,91000,,2022-01-10
+6, Frank Miller ,Engineering,29,75000,London,2021-03-15
+7,Grace Lee,Marketing,150,72000,Liverpool,2023-06-01
+8,Hannah Scott,finance,32,88000, Bristol ,2021-09-25
+9,Ian Clark,Engineering,29,75000,London,2021-03-15
+9,Ian Clark,Engineering,29,75000,London,2021-03-15
+10,Jack Turner,,27,54000,Sheffield,2022-04-18

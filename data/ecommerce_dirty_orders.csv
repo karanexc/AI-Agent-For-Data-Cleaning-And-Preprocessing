@@ -1,0 +1,13 @@
+order_id,customer_name,email,product_category,product_name,quantity,price,order_date,shipping_city
+1001,Alice Brown,alice.brown@email.com,Electronics,Wireless Mouse,2,25.99,2024-01-15,London
+1002,Bob Smith,bob.smith@email.com,home appliances,Vacuum Cleaner,1,149.99,2024-02-01,Manchester
+1003,Charlie Green,charlie.green@email.com,Electronics,Laptop,1,899.99,2024-02-20,Birmingham
+1004,David Lee,david.lee@email.com,Fashion,T-Shirt,3,19.99,2024-03-05,Leeds
+1005,Eva Adams,eva.adams@email.com,Electronics,Smartphone,,699.99,2024-03-18,
+1006, Frank White ,frank.white@email.com,Electronics,Wireless Mouse,2,25.99,2024-01-15,London
+1007,Grace Hall,grace.hall@email.com,Electronics,Headphones,5,-49.99,2024-04-01,Liverpool
+1008,Hannah Scott,,fashion,Jeans,2,49.99,2024-04-10, Bristol 
+1009,Ian Clark,ian.clark@email.com,Electronics,Laptop,1,899.99,2024-02-20,Birmingham
+1009,Ian Clark,ian.clark@email.com,Electronics,Laptop,1,899.99,2024-02-20,Birmingham
+1010,Jack Turner,jack.turner@email.com,,Smart Watch,1,199.99,2024-05-01,Sheffield
+1011,Kate Young,kate.young@email.com,Electronics,Tablet,0,299.99,invalid_date,London

@@ -9,3 +9,10 @@ great-expectations
 scikit-learn
 psycopg2-binary
 streamlit
+openai
+langgraph
+langchain
+dotenv
+langchain_openai
+aiohttp
+python-multipart
