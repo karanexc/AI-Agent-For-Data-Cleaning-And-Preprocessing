@@ -1,0 +1,11 @@
+pandas
+numpy
+sqlalchemy
+requests
+openpyxl
+fastapi
+uvicorn
+great-expectations
+scikit-learn
+psycopg2-binary
+streamlit
